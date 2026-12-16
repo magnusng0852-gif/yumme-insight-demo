@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Yumme • Arcade V2</title>
+<link rel="icon" href="./console/mark.svg"><link rel="stylesheet" href="./console/console.css"><link rel="stylesheet" href="./arcade.css"><link rel="stylesheet" href="./hub.css"><script type="module" src="./app.js"></script></head>
+<body>
+<aside>
+<a class="brand" href="#overview"><span id="mark"></span>Yumme<span class="dot">.</span></a>
+<nav aria-label="Workspace"><small>WORKSPACE</small>
+<a href="#overview"><i data-icon="grid"></i>Overview</a>
+<a href="#monitor"><i data-icon="analytics"></i>Live monitor</a>
+<a href="#conversations"><i data-icon="chat"></i>Conversations</a>
+<a href="#alerts"><i data-icon="bell"></i>Alerts <b id="count"></b></a>
+<a href="#reviews"><i data-icon="chat"></i>Reviews</a>
+<a href="#team"><i data-icon="users"></i>Team</a>
+<a href="#analytics"><i data-icon="analytics"></i>Analytics</a>
+<small>TOOLS</small>
+<a href="#simulator"><i data-icon="spark"></i>Simulator</a>
+<a href="#activity"><i data-icon="calendar"></i>Activity log</a>
+<a href="#settings"><i data-icon="grid"></i>Settings</a>
+<button id="motion"><i data-icon="spark"></i>Pixel effects <span></span></button>
+</nav><div class="land" id="art"></div>
+<div class="user"><span id="avatar"></span><div>Player 01<small>Demo mode</small></div></div>
+</aside>
+<div class="main" id="overview">
+<header><button id="menu" aria-label="Toggle navigation" aria-expanded="false"><i data-icon="menu"></i></button><div class="crumb"><span class="game">ARCADE V2</span></div>
+<a class="back" href="#monitor" id="sync">Demo</a><label><i data-icon="search"></i><input type="search" aria-label="Search orders" placeholder="Search orders..." maxlength="60"><kbd>/</kbd></label>
+<button class="alarm" aria-label="Open high priority alerts"><i data-icon="bell"></i></button>
+</header>
+<main>
+<div class="title"><canvas id="vista" aria-hidden="true"></canvas><div><h1>Support overview</h1><div class="subtitle"><span class="status"></span> Eldorado shop <span> / </span> Demo data</div></div>
+<div class="period"><i data-icon="calendar"></i><select aria-label="Display period" id="period"><option>Last 24h</option><option>Last 7 days</option><option>Last 30 days</option></select><i data-icon="down"></i></div></div>
+<div id="content" aria-live="off"></div>
+<footer>YUMME INSIGHT / ARCADE V2 <span>Demo · Fictional data · Reload to reset</span></footer>
+</main></div>
+<dialog aria-labelledby="order"><button id="close" aria-label="Close">×</button><div id="thread"></div></dialog>
+<div id="toast" role="status"></div>
+</body></html>
